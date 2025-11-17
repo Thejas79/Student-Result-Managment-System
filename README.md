@@ -1,23 +1,24 @@
 # Student-Result-Managment-System
+
 This is a Student Result Management System developed using Java (Swing GUI) and MySQL. The system allows administrators to add students, enter their results, and view academic records in a structured format.
 
-📦 What's Inside?
+📦 What's--Inside?
 After unzipping the project, you’ll find:
 
 graphql
 Copy
 Edit
 Student Result Management System/
-├── src/                           # Java source code files
-│   ├── AdminHome.java
-│   ├── AddResult.java
-│   ├── AddStudent.java
-│   ├── StudentHome.java
-│   └── ... (other GUI and logic files)
+├── src/ # Java source code files
+│ ├── AdminHome.java
+│ ├── AddResult.java
+│ ├── AddStudent.java
+│ ├── StudentHome.java
+│ └── ... (other GUI and logic files)
 ├── sql/
-│   └── student.sql               # SQL script to create and populate DB
-├── README.md                     # Project instructions
-├── lib/                          # Any external JARs if provided
+│ └── student.sql # SQL script to create and populate DB
+├── README.md # Project instructions
+├── lib/ # Any external JARs if provided
 └── ... (config files or resources)
 🛠 Requirements
 Java JDK 8 or later
@@ -96,4 +97,4 @@ Tables like student and result must exist in the database.
 
 You can customize grades, departments, and subjects in the database.
 
-//***all files here are uploaded seperately so combine all and put them in a file***\\
+//**_all files here are uploaded seperately so combine all and put them in a file_**\\
